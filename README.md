@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,420 · **Forks**: 61 · **Open issues**: 54 · **Contributors**: 11
+- **Stars**: 1,421 · **Forks**: 61 · **Open issues**: 54 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -56,28 +56,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 360d | 2025-12-13 | 0 | 1 | 1 | 0 | 2 | 1 |
-| last720d | 2024-12-18 | 0 | 3 | 1 | 0 | 2 | 6 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 360d | 2025-12-14 | 0 | 1 | 1 | 0 | 2 | 1 |
+| last720d | 2024-12-19 | 0 | 3 | 1 | 0 | 2 | 6 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [epr-win.exe](https://github.com/wustho/epr/releases/download/v2.4.15/epr-win.exe) | 6.8 MiB | `other` |
-
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/epr). **5** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.4.15` | ✅ latest |
-| Nix unstable | `2.4.13` | ⚠️ outdated |
-| Alpine edge | `2.4.15` | ✅ latest |
 
 ## Improve this data
 
@@ -88,4 +78,4 @@ Install metadata for epr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:35:19Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:09:48Z._
