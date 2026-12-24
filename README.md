@@ -46,38 +46,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,422 · **Forks**: 62 · **Open issues**: 54 · **Contributors**: 11
+- **Stars**: 1,422 · **Forks**: 63 · **Open issues**: 54 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 12 · **Open PRs**: 1 · **Closed issues**: 34 · **Open issues**: 20 · **Commits**: 160
+- **Releases**: 4 · **Merged PRs**: 12 · **Open PRs**: 3 · **Closed issues**: 34 · **Open issues**: 20 · **Commits**: 160
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-28 | 0 | 1 | 1 | 0 | 2 | 1 |
-| last720d | 2025-01-02 | 0 | 3 | 1 | 0 | 2 | 6 |
+| 30d | 2026-11-24 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last180d | 2026-06-27 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 360d | 2025-12-29 | 0 | 1 | 3 | 0 | 2 | 1 |
+| last720d | 2025-01-03 | 0 | 3 | 3 | 0 | 2 | 6 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [epr-win.exe](https://github.com/wustho/epr/releases/download/v2.4.15/epr-win.exe) | 6.8 MiB | `other` |
-
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/epr). **5** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.4.15` | ✅ latest |
-| Nix unstable | `2.4.13` | ⚠️ outdated |
-| Alpine edge | `2.4.15` | ✅ latest |
 
 ## Improve this data
 
@@ -88,4 +78,4 @@ Install metadata for epr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:46:36Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:46:43Z._
