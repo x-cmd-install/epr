@@ -25,13 +25,13 @@ x install epr
 
 ## OpenSSF Scorecard 评分
 
-总评分: **2.6 / 10**
+总评分: **3.1 / 10**
 
 评分最低的几项:
 
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+- **Code-Review** (2/10) — Found 6/27 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (4/10) — 3 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 4
 
 ## 源代码
 
@@ -46,7 +46,7 @@ x install epr
 
 ## 流行度
 
-- **Star**: 1,422 · **Fork**: 63 · **开放 issue**: 54 · **贡献者**: 11
+- **Star**: 1,423 · **Fork**: 63 · **开放 issue**: 54 · **贡献者**: 11
 
 ## 累计统计
 
@@ -56,12 +56,12 @@ x install epr
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-27 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-29 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 360d | 2025-12-31 | 0 | 1 | 3 | 0 | 2 | 1 |
-| last720d | 2025-01-05 | 0 | 3 | 3 | 0 | 2 | 6 |
+| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last180d | 2026-07-01 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 360d | 2026-01-02 | 0 | 1 | 3 | 0 | 2 | 1 |
+| last720d | 2025-01-07 | 0 | 2 | 3 | 0 | 2 | 5 |
 
 ## Release 资产
 
@@ -78,4 +78,4 @@ epr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:34:26Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:23:50Z._
