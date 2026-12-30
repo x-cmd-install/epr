@@ -14,14 +14,14 @@ x install epr
 
 ## Code insight
 
-Total: **1,129** lines of code across **5** files in the top 5 languages.
+Total: **1,555** lines of code across **11** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,094 | 48 | 130 | 1 |
+| Python | 1,520 | 57 | 211 | 7 |
 | Toml | 30 | 0 | 5 | 2 |
 | Makefile | 5 | 0 | 1 | 1 |
-| Markdown | 0 | 109 | 60 | 1 |
+| Markdown | 0 | 127 | 64 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.15` (2022-09-30)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-12-29
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 1,424 · **Forks**: 63 · **Open issues**: 54 · **Contributors**: 11
+- **Stars**: 1,424 · **Forks**: 64 · **Open issues**: 54 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 12 · **Open PRs**: 3 · **Closed issues**: 34 · **Open issues**: 20 · **Commits**: 160
+- **Releases**: 4 · **Merged PRs**: 18 · **Open PRs**: 11 · **Closed issues**: 39 · **Open issues**: 15 · **Commits**: 176
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 360d | 2026-01-03 | 0 | 1 | 3 | 0 | 2 | 1 |
-| last720d | 2025-01-08 | 0 | 2 | 3 | 0 | 2 | 5 |
+| 30d | 2026-11-30 | 0 | 6 | 10 | 0 | 0 | 10 |
+| last60d | 2026-10-31 | 0 | 6 | 10 | 0 | 1 | 10 |
+| 90d | 2026-10-01 | 0 | 6 | 10 | 0 | 1 | 10 |
+| last180d | 2026-07-03 | 0 | 6 | 10 | 0 | 1 | 10 |
+| 360d | 2026-01-04 | 0 | 7 | 11 | 0 | 2 | 11 |
+| last720d | 2025-01-09 | 0 | 8 | 11 | 0 | 2 | 21 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for epr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:38:53Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:57Z._
