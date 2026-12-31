@@ -14,14 +14,14 @@ x install epr
 
 ## Code insight
 
-Total: **1,555** lines of code across **11** files in the top 5 languages.
+Total: **2,310** lines of code across **20** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,520 | 57 | 211 | 7 |
-| Toml | 30 | 0 | 5 | 2 |
+| Python | 2,272 | 74 | 314 | 16 |
+| Toml | 33 | 1 | 6 | 2 |
 | Makefile | 5 | 0 | 1 | 1 |
-| Markdown | 0 | 127 | 64 | 1 |
+| Markdown | 0 | 192 | 84 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -41,33 +41,43 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.4.15` (2022-09-30)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 1,424 · **Forks**: 64 · **Open issues**: 54 · **Contributors**: 12
+- **Stars**: 1,425 · **Forks**: 63 · **Open issues**: 54 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 18 · **Open PRs**: 11 · **Closed issues**: 39 · **Open issues**: 15 · **Commits**: 176
+- **Releases**: 4 · **Merged PRs**: 33 · **Open PRs**: 0 · **Closed issues**: 51 · **Open issues**: 3 · **Commits**: 223
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 6 | 10 | 0 | 0 | 10 |
-| last60d | 2026-10-31 | 0 | 6 | 10 | 0 | 1 | 10 |
-| 90d | 2026-10-01 | 0 | 6 | 10 | 0 | 1 | 10 |
-| last180d | 2026-07-03 | 0 | 6 | 10 | 0 | 1 | 10 |
-| 360d | 2026-01-04 | 0 | 7 | 11 | 0 | 2 | 11 |
-| last720d | 2025-01-09 | 0 | 8 | 11 | 0 | 2 | 21 |
+| 30d | 2026-12-01 | 0 | 20 | 0 | 0 | 0 | 32 |
+| last60d | 2026-11-01 | 0 | 20 | 0 | 0 | 1 | 32 |
+| 90d | 2026-10-02 | 0 | 20 | 0 | 0 | 1 | 32 |
+| last180d | 2026-07-04 | 0 | 20 | 0 | 0 | 1 | 32 |
+| 360d | 2026-01-05 | 0 | 22 | 0 | 0 | 2 | 35 |
+| last720d | 2025-01-10 | 0 | 23 | 0 | 0 | 2 | 68 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [epr-win.exe](https://github.com/wustho/epr/releases/download/v2.4.15/epr-win.exe) | 6.8 MiB | `other` |
+
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/epr). **5** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.4.15` | ✅ latest |
+| Nix unstable | `2.4.13` | ⚠️ outdated |
+| Alpine edge | `2.4.15` | ✅ latest |
 
 ## Improve this data
 
@@ -78,4 +88,4 @@ Install metadata for epr lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:57Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:11:24Z._
