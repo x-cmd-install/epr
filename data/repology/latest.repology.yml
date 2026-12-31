@@ -1,34 +1,27 @@
-- repo: nix_stable_24_11
+- repo: alpine_edge
+  subrepo: testing
   srcname: epr
+  binname: epr
   visiblename: epr
-  version: 2.4.13
-  origversion: null
-  status: outdated
-  summary: CLI Epub Reader
+  version: 2.4.15
+  origversion: 2.4.15-r3
+  status: newest
+  summary: CLI epub reader
   maintainers:
-    - brightone@protonmail.com
+    - lucidiot@brainshit.fr
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: alpine_edge
+  subrepo: testing
   srcname: epr
-  visiblename: epr
-  version: 2.4.13
-  origversion: null
-  status: outdated
-  summary: CLI Epub Reader
+  binname: epr-pyc
+  visiblename: epr-pyc
+  version: 2.4.15
+  origversion: 2.4.15-r3
+  status: newest
+  summary: Precompiled Python bytecode for epr
   maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: epr
-  visiblename: epr
-  version: 2.4.13
-  origversion: null
-  status: outdated
-  summary: CLI Epub Reader
-  maintainers:
-    - brightone@protonmail.com
+    - lucidiot@brainshit.fr
   licenses:
     - MIT
 - repo: aur
@@ -64,33 +57,40 @@
   origversion: null
   status: rolling
   summary: Command-line EPUB reader
-- repo: alpine_edge
-  subrepo: testing
-  srcname: epr
-  binname: epr
-  visiblename: epr
-  version: 2.4.15
-  origversion: 2.4.15-r2
-  status: newest
-  summary: CLI epub reader
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: testing
-  srcname: epr
-  binname: epr-pyc
-  visiblename: epr-pyc
-  version: 2.4.15
-  origversion: 2.4.15-r2
-  status: newest
-  summary: Precompiled Python bytecode for epr
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
+  srcname: epr
+  visiblename: epr
+  version: 2.4.13
+  origversion: null
+  status: outdated
+  summary: CLI Epub Reader
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: epr
+  visiblename: epr
+  version: 2.4.13
+  origversion: null
+  status: outdated
+  summary: CLI Epub Reader
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: epr
+  visiblename: epr
+  version: 2.4.13
+  origversion: null
+  status: outdated
+  summary: CLI Epub Reader
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
   srcname: epr
   visiblename: epr
   version: 2.4.13
@@ -157,3 +157,15 @@
     - MIT
   categories:
     - extra/base
+- repo: vaur
+  srcname: epr-git
+  binname: epr-git
+  visiblename: epr-git
+  version: 2.4.15.r154.723c77d
+  origversion: 2.4.15.r154.723c77d-1
+  status: rolling
+  summary: CLI Epub Reader
+  maintainers:
+    - jneidel@aur
+  licenses:
+    - MIT
